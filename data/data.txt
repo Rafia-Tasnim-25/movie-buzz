@@ -1,0 +1,30 @@
+Name        :  Nur Hasin
+Password  :  1234
+Mobile       :  016348749857
+Email         :  nur.hasin@gmail.com
+Gender      :  Male
+
+=================
+
+Name        :  Asraful
+Password  :  1234
+Mobile       :  01633333337
+Email         :  asraful1@gmail.com
+Gender      :  Male
+
+=================
+
+Name        :  Arpita
+Password  :  1234
+Mobile       :  01667543259
+Email         :  arp89@gmail.com
+Gender      :  Female
+
+=================
+
+Name        :  Nusrat
+Password  :  pass1
+Mobile       :  01700000000
+Email         :  nusrat@email.com
+Gender      :  Female
+
